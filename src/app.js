@@ -1,3 +1,3 @@
 import { welcome } from "./welcome.js";
 
-console.log(welcome("wrold"));
+console.log(welcome("world"));
